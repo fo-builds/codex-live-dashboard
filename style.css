@@ -1,0 +1,17 @@
+:root{--bg:#0f172a;--card:#1e293b;--accent:#38bdf8;--text:#e2e8f0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);padding:2rem}
+header{text-align:center;margin-bottom:2rem}
+h1{font-size:2rem;color:var(--accent)}
+.sub{color:#94a3b8;margin-top:.4rem}
+#updated{font-size:.8rem;color:#64748b;margin-top:.4rem}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-bottom:2rem}
+.card{background:var(--card);border-radius:12px;padding:1.2rem;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.card h2{font-size:1rem;color:#94a3b8}
+.card .big{font-size:2.2rem;font-weight:700;margin:.3rem 0}
+.card .meta{font-size:.85rem;color:#94a3b8}
+#charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1rem}
+.chartbox{background:var(--card);border-radius:12px;padding:1rem}
+.chartbox h2{font-size:.95rem;color:#94a3b8;margin-bottom:.6rem}
+footer{text-align:center;margin-top:2rem;font-size:.8rem;color:#64748b}
+a{color:var(--accent)}

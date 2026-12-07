@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Data Dashboard — Built with Codex</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Live Data Dashboard</h1>
+  <p class="sub">Real-time weather + air quality for Bengaluru, Hubballi and Delhi — auto-refreshing</p>
+  <p id="updated">loading…</p>
+</header>
+<main id="cards"></main>
+<section id="charts">
+  <div class="chartbox"><h2>Temperature — next 24h</h2><canvas id="tempChart"></canvas></div>
+  <div class="chartbox"><h2>PM2.5 trend — last 24h</h2><canvas id="aqChart"></canvas></div>
+</section>
+<footer>Built live with Codex · GfG × OpenAI Build with Codex · <a href="https://github.com/fo-builds/codex-live-dashboard">source</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
